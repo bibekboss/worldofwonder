@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Augmented Reality</title>
+    <link rel="stylesheet" href="main.css">
+      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css">
+</head>
+<body>
+<div id="xwrapper">
+    <!--Begin: Header-->
+    <div id="xheader">
+        <div class="container">
+            <div id="xheader_browser">
+                <div class="header-btn"><i class="fas fa-bars mr-2"></i> Menu</div>
+            </div>
+            <div id="xheader-menu">
+                <ul class="nav header_menu-list">
+                    <li class="nav-item"><a href="#">Home</a></li>
+                    <li class="nav-item"><a href="#">Our Research</a></li>
+                    <li class="nav-item"><a href="#">About Us</a></li>
+                    <li class="nav-item"><a href="#">technology</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="login">
+            <span class="login-btn">
+                <button class="buttons" id="authButton">SignUp</button>
+            </span>
+        </div>
+    </div>
+    <!-- end header -->
+    <!--start main-->
+    <div class="main-wrapper">
+        <div class="mn-board">
+              <!--start for logo-->
+            <div class="xlogo">
+                <div class="logo">
+                     <a href="home.html"><img src="ar-logo.png" alt="ARIBOT"></a>
+                </div>
+                <div class="xtitle"><h1>ARI</h1><h1 style="color:rgb(240, 147, 6);">BOT</h1></div>
+            </div>
+              <!--end logo-->
+              <!--start search-->
+            <div class="xsearch">
+                <div class="xmain-search">
+                      <input type="text" class="search-input" placeholder="Search here...">
+                      <div class="search-icon">
+                          <i class="fas fa-search"></i>
+                      </div>
+                </div>
+            </div> 
+            
+            <!--end search-->
+            <!--trend topic start-->
+            <div class="trending-topic">
+                <h2>Top Search:</h2>
+                <span class="top">
+                    <a href="#" class="xtag">new technologies</a>, 
+                    <a href="#" class="xtag">latest Augmented reality</a>,
+                    <a href="#" class="xtag">latest Augmented reality</a>, 
+                    <a href="#" class="xtag">Artificial Intelligence</a>,
+                    <a href="#" class="xtag">practical use in different field</a>,
+                    <a href="#" class="xtag">new technologies</a>, 
+                    <a href="#" class="xtag">latest Augmented reality</a>,
+                    <a href="#" class="xtag">latest Augmented reality</a>, 
+                    <a href="#" class="xtag">Artificial Intelligence</a>,
+                    <a href="#" class="xtag">practical use in different field</a>.
+                </span>
+            </div>   
+            <!--trend topic end-->
+        </div>
+        <div class="xbutton">
+            <span><a href="home.html">Full Screen</a></span>
+        </div>
+        <!--icon section start-->
+        <div class="xsection">
+            <span class="xicon"><a href=""><ion-icon name="logo-instagram"></ion-icon></a></span>
+            <span class="xicon"><a href=""><ion-icon name="logo-facebook"></ion-icon></a></span>
+            <span class="xicon"><a href=""><ion-icon name="logo-tiktok"></ion-icon></a></span>
+            <span class="xicon"><a href=""><ion-icon name="logo-youtube"></ion-icon></a></span>
+            <span class="xicon"><a href=""><ion-icon name="logo-whatsapp"></ion-icon></a></span>
+            <span class="xicon"><a href=""><ion-icon name="logo-linkedin"></ion-icon></a></span>
+        </div>
+        <div class="footers">
+         Bibek Kumar Mahato All rights reserved.
+     </div>
+         <!--icon section end-->
+    </div>
+    </div>
+     <!-- JAVASCRIPT -->
+   <script>
+  const menuBtn = document.querySelector('#xheader_browser');
+  const menu = document.querySelector('#xheader-menu');
+
+  function isMobile() {
+    return window.innerWidth <= 760;
+  }
+
+  menuBtn.addEventListener('click', () => {
+    if (isMobile()) {
+      menu.style.display = 'block';
+    }
+  });
+
+  document.addEventListener('click', (e) => {
+    if (isMobile()) {
+      if (!menu.contains(e.target) && !menuBtn.contains(e.target)) {
+        menu.style.display = 'none';
+      }
+    }
+  });
+</script>
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR and AR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="xwrapper">
+        <div class="header">
+            <div class="logo">
+                <img src="images/ar-logo.png" alt="">
+                <h1>Aribot</h1>
+            </div>
+            <div class="search">
+                <input type="search" placeholder="Search here....">
+            </div>
+            <div class="media">
+               <span class="link"><a href="#"></a><img src="images/instagram.png" width="40px" height="40px"></span>
+                <span class="link"><a href="#"></a><img src="images/linkedin1.png" width="40px" height="40px"></span>
+                 <span class="link"><a href="#"></a><img src="images/telegram.png" width="40px" height="40px"></span>
+                  <span class="link"><a href="#"></a><img src="images/whatsapp.png" width="70px" height="70px"></span>
+            </div>
+            <div class="login-btn">
+               <button id="authBtn" class="buttom">login</button>
+            </div>
+        </div>
+         <div class="container">
+                <nav>
+                    <a class="nav-item" href="home.html">Home</a>
+                    <a class="nav-item" href="research.html">research</a>
+                    <a class="nav-item" href="latest.html">Latest News</a>
+                    <a class="nav-item" href="updated.html">Updated</a>
+                    <a class="nav-item" href="popular.html">Popular</a>
+                    <a class="nav-item" href="contact.html">Contact us</a>
+                </nav>
+            </div>
+      
+         <section>
+            <div class="board">
+                <h1>AR + AI Agents: Turning Your Vision Into Intelligent Reality</h1>
+                <div class="re-board">123</div>
+            </div>
+             <div class="board">
+                <h1>The Future of AR: Intelligent Agents That Understand Your World</h1>
+            </div>
+             <div class="board">
+                <h1>When AR Learns to Think: The Rise of Intelligent AI Agents</h1>
+            </div>
+            <div class="board">
+                <h1>Smart AR Agents: Glasses That See, Understand, and Guide You</h1>
+            </div>
+            <div class="board">
+                <h1>The Future of AR: Intelligent Agents That Understand Your World</h1>
+            </div>
+            <div class="board">
+                <h1>AI-Enhanced AR: A New Era of Smart, Context-Aware Reality</h1>
+            </div>
+            <div class="board">
+                <h1>AR Powered by AI Agents: Your Real-Time Expert Everywhere You Look</h1>
+            </div>
+         </section>
+
+
+     <section style="display: flex; clear: both;">
+       <div class="foot">
+        
+        <div class="link-box">
+          <a href="research.html">👉 History of Augmented Reality from 1800s to present</a>
+          <a href="todays.html">👉 whats AR looks like Todays</a>
+          <a href="arai.html">👉 what if we can add AI Agent with AR</a>
+          <a href="#">👉 Understanding AR Through the Lens of AI</a>
+          <a href="#">👉 The Fusion of AR Vision and AI Intelligence</a>
+          <a href="#">👉 AI-Enhanced Augmented Reality Explained Simply</a>
+          <a href="#">👉 When AR Meets AI: A Smarter Digital World</a>
+          <a href="#">👉 Augmented Reality Powered by Intelligent AI</a>
+        </div>
+        <div class="link-box">
+           <div class="link-icon">
+                <a href="#"><img src="images/instagram.png" width="40px" height="40px"></a>
+                <a href="#"><img src="images/linkedin1.png" width="40px" height="40px"></a>
+                <a href="#"><img src="images/youtube-icon.svg" width="40px" height="40px"></a>
+                <a href="#"><img src="images/telegram.png" width="40px" height="40px"></a>
+                <a href="#"><img src="images/whatsapp.png" style=" width: 70px; height: 70px; margin-top: -12px;"></a>
+            </div>
+           <form>
+                <textarea id="comment" name="comment" rows="6" cols="50" placeholder="write your comments here...." maxlength="200"></textarea><br><br>
+                <input type="submit" value="submit" class="buttom">
+           </form>
+        </div>     
+       </div>
+     </section>
+    <section>
+        <div class="footer">
+            <h1>@ All copyright -> Bibek Mahato</h1>
+        </div>
+    </section>
+
+
+
+
+    </div>
+     <!-- JAVASCRIPT -->
+    <script>
+  const authBtn = document.getElementById("authBtn");
+
+  function updateAuthButton() {
+    const loggedIn = localStorage.getItem("loggedIn");
+
+    if (loggedIn) {
+      authBtn.textContent = "Logout";
+    } else {
+      authBtn.textContent = "Login";
+    }
+  }
+
+  authBtn.addEventListener("click", () => {
+    const loggedIn = localStorage.getItem("loggedIn");
+
+    if (loggedIn) {
+      // Logout
+      localStorage.removeItem("loggedIn");
+      alert("Logged out successfully");
+      updateAuthButton();
+    } else {
+      // Go to login page
+      window.location.href = "login.html";
+    }
+  });
+
+  updateAuthButton();
+</script>
+
+</body>
+</html>
